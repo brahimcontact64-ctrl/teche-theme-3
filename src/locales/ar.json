@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "تكنولوجيا متميزة",
+    "subtitle": "اكتشف التميز الإلكتروني",
+    "cta": "اكتشف الآن"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "contact": "اتصل بنا"
+  },
+  "categories": {
+    "title": "فئاتنا",
+    "viewAll": "عرض الكل"
+  },
+  "products": {
+    "title": "منتجاتنا",
+    "inStock": "متوفر",
+    "outOfStock": "نفذت الكمية",
+    "promo": "عرض",
+    "viewDetails": "عرض التفاصيل"
+  },
+  "productDetail": {
+    "specs": "المواصفات",
+    "description": "الوصف",
+    "addToCart": "اطلب الآن"
+  },
+  "featured": {
+    "title": "أفضل السلسلة المميزة",
+    "subtitle": "مجموعة مختارة من الامتياز"
+  },
+  "footer": {
+    "contact": "اتصل بنا",
+    "phone": "الهاتف",
+    "whatsapp": "واتساب",
+    "payment": "الدفع",
+    "paymentMethods": "نقبل الدفع عند التسليم والتحويل البنكي الجزائري",
+    "followUs": "تابعنا",
+    "rights": "جميع الحقوق محفوظة"
+  },
+  "common": {
+    "dzd": "دج",
+    "language": "Français"
+  }
+}

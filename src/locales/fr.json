@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "Technologie Premium",
+    "subtitle": "Découvrez l'excellence électronique",
+    "cta": "Découvrir"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "categories": "Catégories",
+    "contact": "Contact"
+  },
+  "categories": {
+    "title": "Nos Catégories",
+    "viewAll": "Voir tout"
+  },
+  "products": {
+    "title": "Nos Produits",
+    "inStock": "En stock",
+    "outOfStock": "Rupture de stock",
+    "promo": "PROMO",
+    "viewDetails": "Voir détails"
+  },
+  "productDetail": {
+    "specs": "Caractéristiques",
+    "description": "Description",
+    "addToCart": "Commander maintenant"
+  },
+  "featured": {
+    "title": "Top Série Premium",
+    "subtitle": "Notre sélection d'excellence"
+  },
+  "footer": {
+    "contact": "Contact",
+    "phone": "Téléphone",
+    "whatsapp": "WhatsApp",
+    "payment": "Paiement",
+    "paymentMethods": "Nous acceptons le paiement à la livraison et les virements bancaires DZ",
+    "followUs": "Suivez-nous",
+    "rights": "Tous droits réservés"
+  },
+  "common": {
+    "dzd": "DZD",
+    "language": "العربية"
+  }
+}
